@@ -1,4 +1,4 @@
-# Welcome to Denton Monitor's "How We Do It"
+# Denton Monitor's "How We Do It"
 
 Check out the sidebar --------------------------------------------------------------------------------------------------------------->
 
