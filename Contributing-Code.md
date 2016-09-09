@@ -1,0 +1,4 @@
+- The node stack used
+- how to setup on local machine
+- "test your code"
+- How PRs are handled
