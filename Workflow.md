@@ -1,5 +1,5 @@
 # Design
-> Who can you trust when everything you touch turns to gold
+> There's so much gold on things I touch they think I'm Midas, now
 
 ## Before you code up *anything* &ndash;
 1. **Discover.** Who are the users and what are their goals, what will make them happy?
