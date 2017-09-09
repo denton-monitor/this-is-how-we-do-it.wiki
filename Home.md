@@ -1,6 +1,6 @@
 # Denton Monitor's "How We Do It"
 
-Check out the sidebar ------------------------------------------------------------------------->
+Check out the sidebar --------------------------------------------------------------------->
 
 ## Index
 **Workflow**: Getting it done. Step by step. I really think it's just a matter of time.
